@@ -1,0 +1,58 @@
+---
+title: "Fix canonicalization issues"
+status: OLD VERSION, from the Wayback Machine
+source: https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting
+current_page: https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting
+google_last_updated: not shown
+captured: 2023-02-04
+---
+
+> **OLD VERSION, from the Wayback Machine.** Historical copy. Do not follow as current guidance.
+
+# Fix canonicalization issues
+
+ Use the URL Inspection tool to check which page Google considers canonical. Even if you explicitly designate a canonical page, Google might choose a different canonical for various reasons, such as the quality of the content. Before troubleshooting, think about whether the Google-selected canonical makes more sense than your preferred canonical URL for your users coming from Google Search.
+
+ There are various reasons why the selected canonical URL differs from the canonical URL you'd prefer to see in Search. The most common issues are:
+
+ | Common canonicalization issues
+
+  |
+
+## Language variants without localized annotations
+
+*OLD VERSION Google guidance, captured 2023-02-04, not current. From: Fix canonicalization issues (https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting)*
+  |  If you have multiple websites that serve substantially the same content localized to different users around the world, be sure to follow our guidelines for localized sites. For example, if you have different sites for your English-speaking users in the United States, United Kingdom, and Australia respectively, but the content is the same, adding hreflang annotations to your pages can help the right pages surface for users in different regions.
+
+  |
+
+## Incorrect canonical elements
+
+*OLD VERSION Google guidance, captured 2023-02-04, not current. From: Fix canonicalization issues (https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting)*
+  |  Some content management systems (CMS) or CMS plugins can make incorrect use of canonicalization techniques to point to URLs on external websites. Check your HTML with your browser's developer tools to see if so. If your site is indicating an unexpected canonical URL preference, perhaps through incorrect use of rel="canonical" or a 3xx redirect, contact your CMS provider and report this error to them.
+
+  |
+
+## Misconfigured servers
+
+*OLD VERSION Google guidance, captured 2023-02-04, not current. From: Fix canonicalization issues (https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting)*
+  |  Some hosting misconfigurations may cause unexpected cross-domain URL selection. For example:
+
+-  A server may be misconfigured to return content from example.com in response to a request for a URL on other.example
+-  Two unrelated web servers may return identical soft 404 pages that Google fails to identify as error pages. If you notice this is the case, get in touch with your hosting provider.
+
+  |
+
+## Malicious hacking
+
+*OLD VERSION Google guidance, captured 2023-02-04, not current. From: Fix canonicalization issues (https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting)*
+  |  Some attacks on websites introduce code that returns an HTTP 3xx redirect or inserts a cross-domain rel="canonical" link annotation into the HTML <head> or HTTP header, usually pointing to a URL hosting malicious or spammy content. In these cases, our algorithms may choose the malicious or spammy URL instead of the URL on the compromised website.
+
+  |
+
+## A copycat website
+
+*OLD VERSION Google guidance, captured 2023-02-04, not current. From: Fix canonicalization issues (https://developers.google.com/search/docs/crawling-indexing/canonicalization-troubleshooting)*
+  |  In rare situations, our algorithm may select a URL from an external site that is hosting your content without your permission. If you believe that another site is duplicating your content in violation of copyright law, you may contact the site's host to request removal. In addition, you can request that Google remove the infringing page from our search results by filing a request under the Digital Millennium Copyright Act.
+
+ Keep in mind that if a canonical URL is in a Search Console property that you don't own, you won't be able to see any of the traffic for your duplicate page.

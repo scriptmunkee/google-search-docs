@@ -1,0 +1,285 @@
+---
+title: "FAQ (FAQPage, Question, Answer) structured data"
+status: OLD VERSION, from the Wayback Machine
+source: https://developers.google.com/search/docs/appearance/structured-data/faqpage
+current_page: none
+google_last_updated: not shown
+captured: 2023-01-03
+---
+
+> **OLD VERSION, from the Wayback Machine.** Historical copy. Do not follow as current guidance.
+
+# FAQ (FAQPage, Question, Answer) structured data
+
+ Does your site allow users to submit answers to a single question? Use QAPage structured data instead.
+
+ A Frequently Asked Question (FAQ) page contains a list of questions and answers pertaining to a particular topic. Properly marked up FAQ pages may be eligible to have a rich result on Search and an Action on the Google Assistant, which can help your site reach the right users. Here's an example of an FAQ rich result:
+
+ Note: The actual appearance in search results might be different. You can preview most features with the Rich Results Test.
+
+##  How to add structured data
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+ Structured data is a standardized format for providing information about a page and classifying the page content. If you're new to structured data, you can learn more about how structured data works.
+
+ Here's an overview of how to build, test, and release structured data. For a step-by-step guide on how to add structured data to a web page, check out the structured data codelab.
+
+- Add the required properties. Based on the format you're using, learn where to insert structured data on the page.
+ Using a CMS? It may be easier to use a plugin that's integrated into your CMS.
+ Using JavaScript? Learn how to generate structured data with JavaScript.
+
+- Follow the guidelines.
+- Validate your code using the Rich Results Test and fix any critical errors. Consider also fixing any non-critical issues that may be flagged in the tool, as they can help improve the quality of your structured data (however, this isn't necessary to be eligible for rich results).
+- Deploy a few pages that include your structured data and use the URL Inspection tool to test how Google sees the page. Be sure that your page is accessible to Google and not blocked by a robots.txt file, the noindex tag, or login requirements. If the page looks okay, you can ask Google to recrawl your URLs.
+Note: Allow time for re-crawling and re-indexing. Remember that it may take several days after publishing a page for Google to find and crawl it.
+
+- To keep Google informed of future changes, we recommend that you submit a sitemap. You can automate this with the Search Console Sitemap API.
+
+## Feature availability
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+FAQ rich results are available in all countries and languages where Google Search is available. The feature is available on desktop and mobile devices.
+
+## Examples
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+  JSON-LD
+Here's an example of FAQPage in JSON-LD:
+
+```
+<html>
+  <head>
+    <title>Example Site - Frequently Asked Questions(FAQ)</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "What is the return policy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>Most unopened items in new condition and returned within <b>90 days</b> will receive a refund or exchange. Some items have a modified return policy noted on the receipt or packing slip. Items that are opened or damaged or do not have a receipt may be denied a refund or exchange. Items purchased online or in-store may be returned to any store.</p><p>Online purchases may be returned via a major parcel carrier. <a href=https://example.com/returns> Click here </a> to initiate a return.</p>"
+        }
+      }, {
+        "@type": "Question",
+        "name": "How long does it take to process a refund?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We will reimburse you for returned items in the same way you paid for them. For example, any amounts deducted from a gift card will be credited back to a gift card. For returns by mail, once we receive your return, we will process it within 4–5 business days. It may take up to 7 days after we process the return to reflect in your account, depending on your financial institution's processing time."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the policy for late/non-delivery of items ordered online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "<p>Our local teams work diligently to make sure that your order arrives on time, within our normaldelivery hours of 9AM to 8PM in the recipient's time zone. During  busy holiday periods like Christmas, Valentine's and Mother's Day, we may extend our delivery hours before 9AM and after 8PM to ensure that all gifts are delivered on time. If for any reason your gift does not arrive on time, our dedicated Customer Service agents will do everything they can to help successfully resolve your issue.</p><p><a href=https://example.com/orders/>Click here</a> to complete the form with your order-related question(s).</p>"
+        }
+      }, {
+        "@type": "Question",
+        "name": "When will my credit card be charged?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We'll attempt to securely charge your credit card at the point of purchase online. If there's a problem, you'll be notified on the spot and prompted to use another card. Once we receive verification of sufficient funds, your payment will be completed and transferred securely to us. Your account will be charged in 24 to 48 hours."
+        }
+      }, {
+        "@type": "Question",
+        "name": "Will I be charged sales tax for online orders?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text":"Local and State sales tax will be collected if your recipient's mailing address is in: <ul><li>Arizona</li><li>California</li><li>Colorado</li></ul>"}
+        }]
+    }
+    </script>
+  </head>
+  <body>
+  </body>
+</html>
+```
+   Microdata
+Here's an example of FAQPage in Microdata:
+
+```
+<html itemscope itemtype="https://schema.org/FAQPage">
+<head>
+    </head>
+<body>
+  <h1>
+    Frequently Asked Questions(FAQ)
+  </h1>
+  <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <h2 itemprop="name">What is the return policy?</h2>
+    <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+      <div itemprop="text">
+        Most unopened items in new condition and returned within <b>90 days</b> will receive a refund or exchange. Some items have a modified return policy noted on the receipt or packing slip. Items that are opened or damaged or do not have a receipt may be denied a refund or exchange. Items purchased online or in-store may be returned to any store.
+        <br /><p>Online purchases may be returned via a major parcel carrier. <a href="https://example.com/returns"> Click here </a> to initiate a return.</p>
+      </div>
+    </div>
+  </div>
+  <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+    <h2 itemprop="name">How long does it take to process a refund?</h2>
+    <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+      <div itemprop="text">
+        We will reimburse you for returned items in the same way you paid for them. For example, any amounts deducted from a gift card will be credited back to a gift card. For returns by mail, once we receive your return, we will process it within 4–5 business days. It may take up to 7 days after we process the return to reflect in your account, depending on your financial institution's processing time.
+    </div>
+  </div>
+</div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+  <h2 itemprop="name">What is the policy for late/non-delivery of items ordered online?</h2>
+  <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+    <div itemprop="text">
+      Our local teams work diligently to make sure that your order arrives on time, within our normal delivery hours of 9AM to 8PM in the recipient's time zone. During  busy holiday periods like Christmas, Valentine's and Mother's Day, we may extend our delivery hours before 9AM and after 8PM to ensure that all gifts are delivered on time. If for any reason your gift does not arrive on time, our dedicated Customer Service agents will do everything they can to help successfully resolve your issue.
+      <br/> <p><a href="https://example.com/orders/">Click here</a> to complete the form with your order-related question(s).</p>
+    </div>
+  </div>
+</div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+  <h2 itemprop="name">When will my credit card be charged?</h2>
+  <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+    <div itemprop="text">
+      We'll attempt to securely charge your credit card at the point of purchase online. If there's a problem, you'll be notified on the spot and prompted to use another card. Once we receive verification of sufficient funds, your payment will be completed and transferred securely to us. Your account will be charged in 24 to 48 hours.
+    </div>
+  </div>
+</div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+  <h2 itemprop="name">Will I be charged sales tax for online orders?</h2>
+  <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+    <div itemprop="text">
+      Local and State sales tax will be collected if your recipient's mailing address is in:
+      <ul>
+        <li>Arizona</li>
+        <li>California</li>
+        <li>Colorado</li>
+      </ul>
+    </div>
+  </div>
+</div>
+  </body>
+</html>
+```
+
+## Guidelines
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+For your FAQ page to be eligible for FAQ rich results, you must follow these guidelines:
+
+-  General structured data guidelines
+-  Search Essentials
+-  Content guidelines
+
+### Content guidelines
+
+- Only use FAQPage if your page contains FAQs where there's a single answer to each question. If your page has a single question and users can submit alternative answers, use QAPage instead. Here are some examples:
+Valid use cases:
+
+- An FAQ page written by the site itself, with no way for users to submit alternative answers
+- A product support page that lists FAQs, with no way for users to submit alternative answers
+
+Invalid use cases:
+
+- A forum page where users can submit answers to a single question
+- A product support page where users can submit answers to a single question
+- A product page where users can submit multiple questions and answers on a single page
+
+- Don't use FAQPage for advertising purposes.
+- Make sure each Question includes the entire text of the question and make sure each Answer includes the entire text of the answer. The entire question text and answer text may be displayed.
+- Question and answer content may not be displayed as a rich result if it contains any of the following types of content: obscene, profane, sexually explicit, graphically violent, promotion of dangerous or illegal activities, or hateful or harassing language.
+- All FAQ content must be visible to the user on the source page. Here are some examples:
+Valid use cases:
+
+- Both the question and answer are visible on the page.
+- The question is visible on the page, and the answer is hidden behind an expandable section. The user is able to access the answer by clicking the expandable section.
+
+Invalid use cases: The user can't find the FAQ content on the page at all.
+
+- If you have FAQ content that is repetitive on your site (meaning, the same question and answer appear on multiple pages on your site), mark up only one instance of that FAQ for your entire site.
+
+## Structured data type definitions
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+You must include the required properties for your content to be eligible for display as a rich result. You can also include the recommended properties to add more information to your structured data, which could provide a better user experience.
+
+### FAQPage
+
+The full definition of FAQPage is provided on schema.org.
+
+ The FAQPage type indicates that the page is an FAQ with answered questions. There must be one FAQPage type definition per page.
+
+  | Required properties
+
+  | mainEntity  | Question
+ An array of Question elements which comprise the list of answered questions that this FAQPage is about. You must specify at least one valid Question item. A Question item includes both the question and answer.
+
+### Question
+
+The full definition of Question is provided on schema.org.
+
+ The Question type defines a single answered question within the FAQ. Every Question instance must be contained within the mainEntity property array of the schema.org/FAQPage.
+
+ | Required properties
+
+  | acceptedAnswer  | Answer
+The answer to the question. There must be one answer per question.
+
+  | name  | Text
+The full text of the question. For example, "How long does it take to process a refund?".
+
+### Answer
+
+The full definition of Answer is provided on schema.org.
+
+The Answer type defines the acceptedAnswer to each of the Question on this page.
+
+ | Required properties
+
+  | text  | Text
+The full answer to the question. The answer may contain HTML content such as links and lists. Google Search displays the following HTML tags; all other tags are ignored: <h1> through <h6>, <br>, <ol>, <ul>, <li>, <a>, <p>, <div>, <b>, <strong>, <i>, and <em>.
+
+## Monitor rich results with Search Console
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+ Search Console is a tool that helps you monitor how your pages perform in Google Search. You don't have to sign up for Search Console to be included in Google Search results, but it can help you understand and improve how Google sees your site. We recommend checking Search Console in the following cases:
+
+- After deploying structured data for the first time
+- After releasing new templates or updating your code
+- Analyzing traffic periodically
+
+###  After deploying structured data for the first time
+
+ After Google has indexed your pages, look for issues using the relevant Rich result status report. Ideally, there will be an increase of valid items, and no increase in invalid items. If you find issues in your structured data:
+
+- Fix the invalid items.
+- Inspect a live URL to check if the issue persists.
+- Request validation using the status report.
+
+###  After releasing new templates or updating your code
+ When you make significant changes to your website, monitor for increases in structured data invalid items.
+
+- If you see an increase in invalid items, perhaps you rolled out a new template that doesn't work, or your site interacts with the existing template in a new and bad way.
+- If you see a decrease in valid items (not matched by an increase in invalid items), perhaps you are no longer embedding structured data in your pages. Use the  URL Inspection tool to learn what is causing the issue.
+
+Warning: Don't use cached links to debug your pages. Instead, use the URL Inspection Tool because it has the most up-to-date version of your pages.
+
+###  Analyzing traffic periodically
+ Analyze your Google Search traffic using the Performance Report. The data will show you how often your page appears as a rich result in Search, how often users click on it and what is the average position you appear on search results. You can also automatically pull these results with the Search Console API.
+
+## Troubleshooting
+
+*OLD VERSION Google guidance, captured 2023-01-03, not current. From: FAQ (FAQPage, Question, Answer) structured data (https://developers.google.com/search/docs/appearance/structured-data/faqpage)*
+
+ If you're having trouble implementing or debugging structured data, here are some resources that may help you.
+
+- If you're using a content management system (CMS) or someone else is taking care of your site, ask them to help you. Make sure to forward any Search Console message that details the issue to them.
+- Google does not guarantee that features that consume structured data will show up in search results. For a list of common reasons why Google may not show your content in a rich result, see the General Structured Data Guidelines.
+- You might have an error in your structured data. Check the list of structured data errors.
+- If you received a structured data manual action against your page, the structured data on the page will be ignored (although the page can still appear in Google Search results). To fix structured data issues, use the Manual Actions report.
+- Review the guidelines again to identify if your content isn't compliant with the guidelines. The problem can be caused by either spammy content or spammy markup usage. However, the issue may not be a syntax issue, and so the Rich Results Test won't be able to identify these issues.
+- Troubleshoot missing rich results / drop in total rich results.
+- Allow time for re-crawling and re-indexing. Remember that it may take several days after publishing a page for Google to find and crawl it. For general questions about crawling and indexing, check the Google Search crawling and indexing FAQ.
+- Post a question in the Google Search Central forum.
