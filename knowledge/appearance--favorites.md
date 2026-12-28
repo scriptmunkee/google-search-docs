@@ -3,7 +3,7 @@ title: "Guide to Favorites in Google Search for Web Publishers"
 source: https://developers.google.com/search/docs/appearance/favorites
 section: Search appearance
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Help your readers find your site through favorites in Google Search

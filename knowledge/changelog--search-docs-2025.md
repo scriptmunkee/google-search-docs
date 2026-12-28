@@ -3,7 +3,7 @@ title: "Search documentation updates 2025"
 source: https://developers.google.com/search/updates
 section: Documentation changelog
 google_last_updated: 2026-12-11
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Search documentation updates 2025

@@ -3,7 +3,7 @@ title: "Subscription and Paywalled Content Markup"
 source: https://developers.google.com/search/docs/appearance/structured-data/paywalled-content
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Subscription and Paywalled Content Markup | Google Search Central

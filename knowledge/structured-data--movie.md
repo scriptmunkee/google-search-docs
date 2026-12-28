@@ -3,7 +3,7 @@ title: "Mark Up Movies with Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/movie
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Mark Up Movies with Structured Data | Google Search Central

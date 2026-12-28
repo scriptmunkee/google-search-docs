@@ -3,7 +3,7 @@ title: "Places sites: aggregator carousel and refinement chip"
 source: https://developers.google.com/search/docs/appearance/places-sites
 section: Search appearance
 google_last_updated: 2026-09-11
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Places sites: aggregator carousel and refinement chip | Google Search Central

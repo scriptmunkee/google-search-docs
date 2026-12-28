@@ -3,7 +3,7 @@ title: "Google Images SEO: Image Metadata"
 source: https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata
 section: Structured data
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Images SEO: Image Metadata | Google Search Central

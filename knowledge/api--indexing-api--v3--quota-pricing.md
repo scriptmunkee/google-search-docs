@@ -3,7 +3,7 @@ title: "Quota | Indexing API Documentation"
 source: https://developers.google.com/search/apis/indexing-api/v3/quota-pricing
 section: Indexing API and Trends API
 google_last_updated: 2026-11-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Quota | Indexing API Documentation | Google Search Central

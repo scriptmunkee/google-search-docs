@@ -3,7 +3,7 @@ title: "Carousels (Beta) Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/carousels-beta
 section: Structured data
 google_last_updated: 2026-09-11
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Carousels (Beta) Structured Data | Google Search Central

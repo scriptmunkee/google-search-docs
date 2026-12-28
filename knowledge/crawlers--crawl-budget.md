@@ -3,7 +3,7 @@ title: "Crawl Budget Management"
 source: https://developers.google.com/crawling/docs/crawl-budget
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-07-22
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Crawl Budget Management | Google Crawling Infrastructure

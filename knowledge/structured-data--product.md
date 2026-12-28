@@ -3,7 +3,7 @@ title: "Intro to Product Structured Data on Google"
 source: https://developers.google.com/search/docs/appearance/structured-data/product
 section: Structured data
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Intro to Product Structured Data on Google | Google Search Central

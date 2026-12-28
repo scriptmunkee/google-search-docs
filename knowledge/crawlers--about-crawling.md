@@ -3,7 +3,7 @@ title: "Things to Know about Google's Web Crawling"
 source: https://developers.google.com/crawling/docs/about-crawling
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-03-03
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Things to Know about Google's Web Crawling | Google Crawling Infrastructure

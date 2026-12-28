@@ -3,7 +3,7 @@ title: "How Google Interprets the robots.txt Specification"
 source: https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How Google interprets the robots.txt specification

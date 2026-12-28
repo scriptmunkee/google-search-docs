@@ -3,7 +3,7 @@ title: "How to Submit a Question for Google SEO Office Hours"
 source: https://developers.google.com/search/help/office-hours
 section: Office hours transcripts (historical)
 google_last_updated: 2024-10-31
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Submit a Question for Google SEO Office Hours | Google Search Central

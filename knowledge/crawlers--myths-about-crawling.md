@@ -3,7 +3,7 @@ title: "Myths and facts about crawling"
 source: https://developers.google.com/crawling/docs/myths-about-crawling
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2025-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Myths and facts about crawling | Google Crawling Infrastructure

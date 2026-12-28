@@ -3,7 +3,7 @@ title: "How to Create a Search Console Bubble Chart"
 source: https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis
 section: Monitoring and debugging
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Create a Search Console Bubble Chart | Google Search Central

@@ -3,7 +3,7 @@ title: "Get started with Google Trends"
 source: https://developers.google.com/search/docs/monitor-debug/trends-start
 section: Monitoring and debugging
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Get started with Google Trends | Google Search Central

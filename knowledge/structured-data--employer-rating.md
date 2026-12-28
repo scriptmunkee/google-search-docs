@@ -3,7 +3,7 @@ title: "Employer Rating (EmployerAggregateRating) Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/employer-rating
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Employer Rating (EmployerAggregateRating) Structured Data | Google Search Central

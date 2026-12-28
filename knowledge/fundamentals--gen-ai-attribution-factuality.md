@@ -3,7 +3,7 @@ title: "Attribution and Factuality in Search Generative AI Features"
 source: https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality
 section: Fundamentals and AI guidance
 google_last_updated: 2026-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Attribution and factuality in Search generative AI features

@@ -3,7 +3,7 @@ title: "Discussion Forum (DiscussionForumPosting, SocialMediaPosting) Schema Mar
 source: https://developers.google.com/search/docs/appearance/structured-data/discussion-forum
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Discussion Forum (DiscussionForumPosting, SocialMediaPosting) Schema Markup | Google Search Central

@@ -3,7 +3,7 @@ title: "Create a News Sitemap"
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Create a News Sitemap | Google Search Central

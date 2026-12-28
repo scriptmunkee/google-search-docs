@@ -3,7 +3,7 @@ title: "Report Spam, Phishing, or Malware"
 source: https://developers.google.com/search/help/report-quality-issues
 section: Help and FAQs
 google_last_updated: 2026-04-23
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Report Spam, Phishing, or Malware | Google Search Central

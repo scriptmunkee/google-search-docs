@@ -3,7 +3,7 @@ title: "Create and Submit a robots.txt File"
 source: https://developers.google.com/crawling/docs/robots-txt/create-robots-txt
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2025-11-21
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Create and Submit a robots.txt File | Google Crawling Infrastructure

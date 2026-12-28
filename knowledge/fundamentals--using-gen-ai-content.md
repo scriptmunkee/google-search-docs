@@ -3,7 +3,7 @@ title: "Google Search's Guidance on Generative AI Content on Your Website"
 source: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
 section: Fundamentals and AI guidance
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search's Guidance on Generative AI Content on Your Website | Google Search Central

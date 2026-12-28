@@ -3,7 +3,7 @@ title: "Video SEO Best Practices"
 source: https://developers.google.com/search/docs/appearance/video
 section: Search appearance
 google_last_updated: 2025-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Video SEO Best Practices | Google Search Central

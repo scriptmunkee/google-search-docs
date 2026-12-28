@@ -3,7 +3,7 @@ title: "Package Tracking on Google"
 source: https://developers.google.com/search/docs/appearance/package-tracking
 section: Search appearance
 google_last_updated: 2026-07-14
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Package Tracking on Google | Google Search Central

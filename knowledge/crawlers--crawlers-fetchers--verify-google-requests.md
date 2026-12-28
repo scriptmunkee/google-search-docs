@@ -3,7 +3,7 @@ title: "Verify Requests from Google Crawlers and Fetchers"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-11-23
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Verify Requests from Google Crawlers and Fetchers | Google Crawling Infrastructure

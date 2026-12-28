@@ -3,7 +3,7 @@ title: "Control How Your Content Is Used for Generative AI at Google"
 source: https://developers.google.com/search/docs/fundamentals/gen-ai-controls
 section: Fundamentals and AI guidance
 google_last_updated: 2026-11-24
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Control How Your Content Is Used for Generative AI at Google | Google Search Central

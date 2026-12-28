@@ -3,7 +3,7 @@ title: "Install Client Libraries | Indexing API Documentation"
 source: https://developers.google.com/search/apis/indexing-api/v3/libraries
 section: Indexing API and Trends API
 google_last_updated: 2026-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Install Client Libraries

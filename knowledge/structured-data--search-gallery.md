@@ -3,7 +3,7 @@ title: "Structured Data Markup that Google Search Supports"
 source: https://developers.google.com/search/docs/appearance/structured-data/search-gallery
 section: Structured data
 google_last_updated: 2026-10-16
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Structured Data Markup that Google Search Supports | Google Search Central

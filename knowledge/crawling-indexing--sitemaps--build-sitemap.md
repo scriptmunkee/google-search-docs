@@ -3,7 +3,7 @@ title: "Build and Submit a Sitemap"
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
 section: Crawling and indexing
 google_last_updated: 2026-12-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Build and submit a sitemap

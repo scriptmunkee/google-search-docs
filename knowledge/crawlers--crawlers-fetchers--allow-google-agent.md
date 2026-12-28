@@ -3,7 +3,7 @@ title: "Allow Google-Agent Traffic"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-11-17
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Allow Google-Agent Traffic | Google Crawling Infrastructure

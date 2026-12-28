@@ -3,7 +3,7 @@ title: "How To Add Product Snippet Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/product-snippet
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How To Add Product Snippet Structured Data | Google Search Central

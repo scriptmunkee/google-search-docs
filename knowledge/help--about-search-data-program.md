@@ -3,7 +3,7 @@ title: "Google European Search Dataset Licensing Program"
 source: https://developers.google.com/search/help/about-search-data-program
 section: Help and FAQs
 google_last_updated: 2026-09-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google European Search Dataset Licensing Program | Google Search Central

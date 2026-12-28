@@ -3,7 +3,7 @@ title: "Google Search Ranking Hub"
 source: https://developers.google.com/search/docs/ranking
 section: Ranking and updates
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 ![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-hero.png)

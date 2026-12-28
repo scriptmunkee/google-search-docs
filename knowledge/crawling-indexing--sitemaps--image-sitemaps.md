@@ -3,7 +3,7 @@ title: "Image Sitemaps"
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Image Sitemaps | Google Search Central

@@ -3,7 +3,7 @@ title: "Reduce Google Crawl Rate"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-10-06
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Reduce Google Crawl Rate | Google Crawling Infrastructure

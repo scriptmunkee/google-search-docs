@@ -3,7 +3,7 @@ title: "Add a Search Profile Badge to Your Website"
 source: https://developers.google.com/search/docs/appearance/search-profiles
 section: Search appearance
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Add a Search Profile Badge to Your Website | Google Search Central

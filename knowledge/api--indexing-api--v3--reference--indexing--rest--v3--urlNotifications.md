@@ -3,7 +3,7 @@ title: "REST Resource: urlNotifications  |  Indexing API"
 source: https://developers.google.com/search/apis/indexing-api/v3/reference/indexing/rest/v3/urlNotifications
 section: Indexing API and Trends API
 google_last_updated: 2024-10-31
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # REST Resource: urlNotifications

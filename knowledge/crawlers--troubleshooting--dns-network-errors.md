@@ -3,7 +3,7 @@ title: "Debug Network and DNS Errors for Google's Crawlers"
 source: https://developers.google.com/crawling/docs/troubleshooting/dns-network-errors
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2025-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Debug Network and DNS Errors for Google's Crawlers | Google Crawling Infrastructure

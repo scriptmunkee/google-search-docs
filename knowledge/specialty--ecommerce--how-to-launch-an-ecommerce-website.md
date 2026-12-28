@@ -3,7 +3,7 @@ title: "How To Launch an Ecommerce Site on Google"
 source: https://developers.google.com/search/docs/specialty/ecommerce/how-to-launch-an-ecommerce-website
 section: Ecommerce, international and explicit content
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How To Launch an Ecommerce Site on Google | Google Search Central

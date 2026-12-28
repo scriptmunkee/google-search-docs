@@ -3,7 +3,7 @@ title: "How HTTP Status Codes Affect Google's Crawlers"
 source: https://developers.google.com/crawling/docs/troubleshooting/http-status-codes
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-02-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How HTTP Status Codes Affect Google's Crawlers | Google Crawling Infrastructure

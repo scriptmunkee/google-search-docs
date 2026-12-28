@@ -3,7 +3,7 @@ title: "Technical SEO Techniques and Strategies"
 source: https://developers.google.com/search/docs/fundamentals/get-started
 section: Fundamentals and AI guidance
 google_last_updated: 2026-11-27
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Technical SEO Techniques and Strategies | Google Search Central

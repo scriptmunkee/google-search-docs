@@ -3,7 +3,7 @@ title: "SEO Starter Guide: The Basics"
 source: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 section: Fundamentals and AI guidance
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # SEO Starter Guide: The Basics | Google Search Central

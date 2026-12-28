@@ -3,7 +3,7 @@ title: "March 2023 Google SEO Office Hours Transcript"
 source: https://developers.google.com/search/help/office-hours/2023/march
 section: Office hours transcripts (historical)
 google_last_updated: 2023-03-09
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # March 2023 Google SEO Office Hours Transcript | Google Search Central

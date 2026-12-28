@@ -3,7 +3,7 @@ title: "Visual Elements Gallery of Google Search"
 source: https://developers.google.com/search/docs/appearance/visual-elements-gallery
 section: Search appearance
 google_last_updated: 2026-02-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Visual Elements Gallery of Google Search | Google Search Central

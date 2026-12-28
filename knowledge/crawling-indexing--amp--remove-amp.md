@@ -3,7 +3,7 @@ title: "How To Remove your AMP Pages From Search"
 source: https://developers.google.com/search/docs/crawling-indexing/amp/remove-amp
 section: Crawling and indexing
 google_last_updated: 2026-07-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How To Remove your AMP Pages From Search | Google Search Central

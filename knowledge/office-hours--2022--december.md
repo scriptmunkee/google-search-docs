@@ -3,7 +3,7 @@ title: "December 2022 Google SEO Office Hours Transcript"
 source: https://developers.google.com/search/help/office-hours/2022/december
 section: Office hours transcripts (historical)
 google_last_updated: 2022-12-29
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # December 2022 Google SEO Office Hours Transcript | Google Search Central

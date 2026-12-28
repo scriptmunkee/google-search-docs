@@ -3,7 +3,7 @@ title: "Do You Need an SEO? Tips for Hiring an SEO"
 source: https://developers.google.com/search/docs/fundamentals/do-i-need-seo
 section: Fundamentals and AI guidance
 google_last_updated: 2026-06-05
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Do You Need an SEO? Tips for Hiring an SEO | Google Search Central

@@ -3,7 +3,7 @@ title: "Ecosystem Carousel in Google Search"
 source: https://developers.google.com/search/docs/appearance/ecosystem-carousel
 section: Search appearance
 google_last_updated: 2026-12-03
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Ecosystem carousel in Google Search

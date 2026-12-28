@@ -3,7 +3,7 @@ title: "Ecommerce Product Data and Content on Google"
 source: https://developers.google.com/search/docs/specialty/ecommerce/where-ecommerce-data-can-appear-on-google
 section: Ecommerce, international and explicit content
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Ecommerce Product Data and Content on Google | Google Search Central

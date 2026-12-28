@@ -3,7 +3,7 @@ title: "Localized Versions of your Pages"
 source: https://developers.google.com/search/docs/specialty/international/localized-versions
 section: Ecommerce, international and explicit content
 google_last_updated: 2026-09-21
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Localized Versions of your Pages | Google Search Central

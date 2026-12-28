@@ -3,7 +3,7 @@ title: "Learn About Article Schema Markup"
 source: https://developers.google.com/search/docs/appearance/structured-data/article
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Learn About Article Schema Markup | Google Search Central

@@ -3,7 +3,7 @@ title: "Using Search Console and Google Analytics Data for SEO"
 source: https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console
 section: Monitoring and debugging
 google_last_updated: 2026-01-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Using Search Console and Google Analytics Data for SEO | Google Search Central

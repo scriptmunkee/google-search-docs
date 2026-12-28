@@ -3,7 +3,7 @@ title: "How to Use the Google Search Status Dashboard"
 source: https://developers.google.com/search/help/status-dashboard
 section: Help and FAQs
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Use the Google Search Status Dashboard | Google Search Central

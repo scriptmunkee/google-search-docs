@@ -3,7 +3,7 @@ title: "Google's Guide to Optimizing for Generative AI Features on Google Search
 source: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 section: Fundamentals and AI guidance
 google_last_updated: 2026-12-02
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central

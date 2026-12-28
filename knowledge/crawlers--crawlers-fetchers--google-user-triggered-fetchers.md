@@ -3,7 +3,7 @@ title: "Google User-Triggered Fetchers"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-11-27
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # List of Google user-triggered fetchers

@@ -3,7 +3,7 @@ title: "April 2024 Google SEO Office Hours Transcript"
 source: https://developers.google.com/search/help/office-hours/2024/april
 section: Office hours transcripts (historical)
 google_last_updated: 2024-04-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # April 2024 Google SEO Office Hours Transcript | Google Search Central

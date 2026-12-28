@@ -3,7 +3,7 @@ title: "Prevent User-Generated Spam on Your Site"
 source: https://developers.google.com/search/docs/monitor-debug/prevent-abuse
 section: Monitoring and debugging
 google_last_updated: 2026-10-26
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Prevent User-Generated Spam on Your Site | Google Search Central

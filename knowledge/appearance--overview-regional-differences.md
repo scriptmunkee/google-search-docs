@@ -3,7 +3,7 @@ title: "Regional differences in Search experience"
 source: https://developers.google.com/search/docs/appearance/overview-regional-differences
 section: Search appearance
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Regional differences in Search experience

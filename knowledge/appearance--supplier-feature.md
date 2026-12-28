@@ -3,7 +3,7 @@ title: "Supplier feature in Google Search"
 source: https://developers.google.com/search/docs/appearance/supplier-feature
 section: Search appearance
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Supplier feature in Google Search

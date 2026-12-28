@@ -3,7 +3,7 @@ title: "Add a Byline Date to Google Search Results"
 source: https://developers.google.com/search/docs/appearance/publication-dates
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Add a Byline Date to Google Search Results | Google Search Central

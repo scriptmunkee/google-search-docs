@@ -3,7 +3,7 @@ title: "Google Trends API Alpha"
 source: https://developers.google.com/search/apis/trends
 section: Indexing API and Trends API
 google_last_updated: not shown
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 ![](http://developers.google.com/static/search/apis/trends/images/trends-api-marquee.png)

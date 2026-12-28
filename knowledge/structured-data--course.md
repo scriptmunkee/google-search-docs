@@ -3,7 +3,7 @@ title: "Use Schema for Course List"
 source: https://developers.google.com/search/docs/appearance/structured-data/course
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Use Schema for Course List | Google Search Central

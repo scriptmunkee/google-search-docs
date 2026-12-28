@@ -3,7 +3,7 @@ title: "Get on Discover"
 source: https://developers.google.com/search/docs/appearance/google-discover
 section: Search appearance
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Get on Discover | Google Search Central

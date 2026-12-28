@@ -3,7 +3,7 @@ title: "Pagination Best Practices for Google"
 source: https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading
 section: Ecommerce, international and explicit content
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Pagination Best Practices for Google | Google Search Central

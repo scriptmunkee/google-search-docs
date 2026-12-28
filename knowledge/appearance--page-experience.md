@@ -3,7 +3,7 @@ title: "Understanding Google Page Experience"
 source: https://developers.google.com/search/docs/appearance/page-experience
 section: Search appearance
 google_last_updated: 2026-09-22
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Understanding Google Page Experience | Google Search Central

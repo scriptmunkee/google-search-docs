@@ -3,7 +3,7 @@ title: "Merchant Shipping Policy Structured Data (ShippingService)"
 source: https://developers.google.com/search/docs/appearance/structured-data/shipping-policy
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Merchant Shipping Policy Structured Data (ShippingService) | Google Search Central

@@ -3,7 +3,7 @@ title: "SEO Guide for Web Developers"
 source: https://developers.google.com/search/docs/fundamentals/get-started-developers
 section: Fundamentals and AI guidance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # SEO Guide for Web Developers | Google Search Central

@@ -3,7 +3,7 @@ title: "My Site is Incorrectly Flagged as Explicit in Google Search"
 source: https://developers.google.com/search/docs/specialty/explicit/troubleshooting
 section: Ecommerce, international and explicit content
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # My Site is Incorrectly Flagged as Explicit in Google Search | Google Search Central

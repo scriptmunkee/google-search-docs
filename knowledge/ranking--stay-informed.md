@@ -3,7 +3,7 @@ title: "How to Stay Informed on Google Search Ranking Updates"
 source: https://developers.google.com/search/docs/ranking/stay-informed
 section: Ranking and updates
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Stay Informed on Google Search Ranking Updates | Google Search Central

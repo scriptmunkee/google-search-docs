@@ -3,7 +3,7 @@ title: "Analyze Social and Video Content in Search Console"
 source: https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content
 section: Monitoring and debugging
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Analyze Social and Video Content in Search Console | Google Search Central

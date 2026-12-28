@@ -3,7 +3,7 @@ title: "Can't access the Trends API docs"
 source: https://developers.google.com/search/apis/trends/help/cant-access-docs
 section: Indexing API and Trends API
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Can't access the Trends API docs

@@ -3,7 +3,7 @@ title: "Understand JavaScript SEO Basics"
 source: https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics
 section: Crawling and indexing
 google_last_updated: 2026-03-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Understand JavaScript SEO Basics | Google Search Central

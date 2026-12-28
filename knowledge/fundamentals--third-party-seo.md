@@ -3,7 +3,7 @@ title: "Google Search's Guidance on Third-Party SEO Tools & Advice"
 source: https://developers.google.com/search/docs/fundamentals/third-party-seo
 section: Fundamentals and AI guidance
 google_last_updated: 2026-06-05
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search's Guidance on Third-Party SEO Tools & Advice | Google Search Central

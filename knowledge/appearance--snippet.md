@@ -3,7 +3,7 @@ title: "How to Write Meta Descriptions"
 source: https://developers.google.com/search/docs/appearance/snippet
 section: Search appearance
 google_last_updated: 2026-04-20
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Write Meta Descriptions | Google Search Central

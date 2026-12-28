@@ -1,6 +1,6 @@
 # Retired and moved Google Search docs
 
-Checked 2026-12-23. These old URLs no longer serve their own page. Do not recommend a feature listed as retired. Not a full history: see the changelog files for older removals.
+Checked 2026-12-28. These old URLs no longer serve their own page. Do not recommend a feature listed as retired. Not a full history: see the changelog files for older removals.
 
 ## Retired: now redirects to the changelog, or gone
 

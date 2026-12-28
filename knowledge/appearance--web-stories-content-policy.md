@@ -3,7 +3,7 @@ title: "Google Web Story Content Policies"
 source: https://developers.google.com/search/docs/appearance/web-stories-content-policy
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Web Story Content Policies | Google Search Central

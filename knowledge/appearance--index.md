@@ -3,7 +3,7 @@ title: "Google Search Appearance"
 source: https://developers.google.com/search/docs/appearance
 section: Search appearance
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Overview of Search appearance topics

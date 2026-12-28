@@ -3,7 +3,7 @@ title: "A Guide to Google Search Ranking Systems"
 source: https://developers.google.com/search/docs/ranking/ranking-systems-guide
 section: Ranking and updates
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # A Guide to Google Search Ranking Systems | Google Search Central

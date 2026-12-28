@@ -3,7 +3,7 @@ title: "Google's Guide to Authenticating Requests with Web Bot Auth (Experimenta
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-10-13
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google's Guide to Authenticating Requests with Web Bot Auth (Experimental) | Google Crawling Infrastructure

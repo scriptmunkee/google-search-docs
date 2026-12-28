@@ -3,7 +3,7 @@ title: "Ask Google to Recrawl Your Website"
 source: https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Ask Google to Recrawl Your Website | Google Search Central

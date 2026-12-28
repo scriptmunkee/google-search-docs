@@ -3,7 +3,7 @@ title: "Tennessee SB2262 (2026): Notifications for Small Businesses"
 source: https://developers.google.com/search/help/small-business-notifications
 section: Help and FAQs
 google_last_updated: 2026-06-29
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Tennessee SB2262 (2026): Notifications for Small Businesses | Google Search Central

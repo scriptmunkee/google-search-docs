@@ -3,7 +3,7 @@ title: "Google Feedfetcher"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/feedfetcher
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-02-11
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Feedfetcher | Google Crawling Infrastructure

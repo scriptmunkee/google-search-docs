@@ -3,7 +3,7 @@ title: "Prevent Abuse on Your Site"
 source: https://developers.google.com/search/docs/monitor-debug/security
 section: Monitoring and debugging
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Prevent Abuse on Your Site | Google Search Central

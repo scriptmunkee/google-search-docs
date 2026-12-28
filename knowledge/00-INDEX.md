@@ -1,6 +1,6 @@
 # Index of Google Search documentation
 
-Retrieved 2026-12-23. 238 live pages in 244 files.
+Retrieved 2026-12-28. 238 live pages in 244 files.
 
 Start here to find the right file. Dates are Google's own last-updated dates.
 

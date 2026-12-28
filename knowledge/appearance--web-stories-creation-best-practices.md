@@ -3,7 +3,7 @@ title: "Best Practices for Creating Web Stories"
 source: https://developers.google.com/search/docs/appearance/web-stories-creation-best-practices
 section: Search appearance
 google_last_updated: 2026-06-09
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Best Practices for Creating Web Stories | Google Search Central

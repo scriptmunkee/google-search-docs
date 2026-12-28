@@ -3,7 +3,7 @@ title: "Google Search's Core Updates"
 source: https://developers.google.com/search/docs/ranking/core-updates
 section: Ranking and updates
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search's Core Updates | Google Search Central

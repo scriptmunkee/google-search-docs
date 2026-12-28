@@ -3,7 +3,7 @@ title: "Fact Check (ClaimReview) Markup for Search"
 source: https://developers.google.com/search/docs/appearance/structured-data/factcheck
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Fact Check (ClaimReview) Markup for Search | Google Search Central

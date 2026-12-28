@@ -3,7 +3,7 @@ title: "Enable Web Stories on Google"
 source: https://developers.google.com/search/docs/appearance/enable-web-stories
 section: Search appearance
 google_last_updated: 2026-07-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Enable Web Stories on Google | Google Search Central

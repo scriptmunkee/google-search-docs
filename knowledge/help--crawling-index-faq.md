@@ -3,7 +3,7 @@ title: "FAQ: Google Search Crawling And Indexing"
 source: https://developers.google.com/search/help/crawling-index-faq
 section: Help and FAQs
 google_last_updated: 2026-12-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search crawling and indexing FAQ

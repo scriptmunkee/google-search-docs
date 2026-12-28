@@ -3,7 +3,7 @@ title: "Google's common crawlers and user agents"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # List of Google's common crawlers and user agents

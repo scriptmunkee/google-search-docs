@@ -3,7 +3,7 @@ title: "Qualify Outbound Links for SEO"
 source: https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Qualify Outbound Links for SEO | Google Search Central

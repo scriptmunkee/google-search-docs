@@ -3,7 +3,7 @@ title: "Google Search Essentials (formerly Webmaster Guidelines)"
 source: https://developers.google.com/search/docs/essentials
 section: Search Essentials and spam policies
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search Essentials (formerly Webmaster Guidelines) | Google Search Central

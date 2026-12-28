@@ -3,7 +3,7 @@ title: "General Structured Data Guidelines"
 source: https://developers.google.com/search/docs/appearance/structured-data/sd-policies
 section: Structured data
 google_last_updated: 2026-07-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # General Structured Data Guidelines | Google Search Central

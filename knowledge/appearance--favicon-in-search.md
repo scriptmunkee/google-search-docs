@@ -3,7 +3,7 @@ title: "Define Website Favicon for Search Results"
 source: https://developers.google.com/search/docs/appearance/favicon-in-search
 section: Search appearance
 google_last_updated: 2026-10-27
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Define Website Favicon for Search Results | Google Search Central

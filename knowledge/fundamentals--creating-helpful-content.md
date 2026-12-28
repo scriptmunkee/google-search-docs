@@ -3,7 +3,7 @@ title: "Creating Helpful, Reliable, People-First Content"
 source: https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 section: Fundamentals and AI guidance
 google_last_updated: 2026-10-05
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Creating Helpful, Reliable, People-First Content | Google Search Central

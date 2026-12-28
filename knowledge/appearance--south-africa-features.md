@@ -3,7 +3,7 @@ title: "South African badge and refinement chip in Google Search"
 source: https://developers.google.com/search/docs/appearance/south-africa-features
 section: Search appearance
 google_last_updated: 2026-12-02
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # South African badge and refinement chip in Google Search | Google Search Central

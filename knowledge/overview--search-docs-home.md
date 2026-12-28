@@ -3,7 +3,7 @@ title: "Documentation to Improve SEO"
 source: https://developers.google.com/search/docs
 section: Overview
 google_last_updated: 2025-02-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 ## Explore Google Search documentation to improve your site's SEO

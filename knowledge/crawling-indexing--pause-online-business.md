@@ -3,7 +3,7 @@ title: "Temporarily Pause Or Disable Website"
 source: https://developers.google.com/search/docs/crawling-indexing/pause-online-business
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Temporarily Pause Or Disable Website | Google Search Central

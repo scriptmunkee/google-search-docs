@@ -3,7 +3,7 @@ title: "Learn About What Sitelinks Are"
 source: https://developers.google.com/search/docs/appearance/sitelinks
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Learn About What Sitelinks Are | Google Search Central

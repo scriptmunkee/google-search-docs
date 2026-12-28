@@ -3,7 +3,7 @@ title: "Video (VideoObject, Clip, BroadcastEvent) Schema Markup"
 source: https://developers.google.com/search/docs/appearance/structured-data/video
 section: Structured data
 google_last_updated: 2026-09-24
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Video (VideoObject, Clip, BroadcastEvent) Schema Markup | Google Search Central

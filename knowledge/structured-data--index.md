@@ -3,7 +3,7 @@ title: "Schema Markup Testing Tool"
 source: https://developers.google.com/search/docs/appearance/structured-data
 section: Structured data
 google_last_updated: not shown
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 ### Test your structured data

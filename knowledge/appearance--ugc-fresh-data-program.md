@@ -3,7 +3,7 @@ title: "About the UGC Fresh Data Program"
 source: https://developers.google.com/search/docs/appearance/ugc-fresh-data-program
 section: Search appearance
 google_last_updated: 2026-12-11
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # UGC Fresh Data Program

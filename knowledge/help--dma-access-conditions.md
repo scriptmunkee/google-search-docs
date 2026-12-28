@@ -3,7 +3,7 @@ title: "Google Search DMA Access Conditions"
 source: https://developers.google.com/search/help/dma-access-conditions
 section: Help and FAQs
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Search DMA Access Conditions | Google Search Central

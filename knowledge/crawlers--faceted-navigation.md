@@ -3,7 +3,7 @@ title: "Managing crawling of faceted navigation URLs"
 source: https://developers.google.com/crawling/docs/faceted-navigation
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2025-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Managing crawling of faceted navigation URLs | Google Crawling Infrastructure

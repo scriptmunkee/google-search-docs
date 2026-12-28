@@ -3,7 +3,7 @@ title: "What Is Googlebot"
 source: https://developers.google.com/search/docs/crawling-indexing/googlebot
 section: Crawling and indexing
 google_last_updated: 2026-02-03
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # What Is Googlebot | Google Search Central

@@ -3,7 +3,7 @@ title: "Google Safe Browsing Repeat Offenders Policy"
 source: https://developers.google.com/search/docs/monitor-debug/security/safe-browsing-repeat-offenders
 section: Monitoring and debugging
 google_last_updated: 2026-11-19
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Safe Browsing Repeat Offenders Policy | Google Search Central

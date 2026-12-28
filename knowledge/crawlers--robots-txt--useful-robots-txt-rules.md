@@ -3,7 +3,7 @@ title: "Useful robots.txt Rules"
 source: https://developers.google.com/crawling/docs/robots-txt/useful-robots-txt-rules
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-06-12
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Useful robots.txt Rules | Google Crawling Infrastructure

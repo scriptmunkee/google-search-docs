@@ -3,7 +3,7 @@ title: "Spam Policies for Google Web Search"
 source: https://developers.google.com/search/docs/essentials/spam-policies
 section: Search Essentials and spam policies
 google_last_updated: 2026-11-23
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Spam Policies for Google Web Search | Google Search Central

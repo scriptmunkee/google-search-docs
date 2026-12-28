@@ -3,7 +3,7 @@ title: "Support and Feedback for the Alpha Program"
 source: https://developers.google.com/search/apis/trends/help
 section: Indexing API and Trends API
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Support and feedback for the alpha program

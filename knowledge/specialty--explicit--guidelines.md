@@ -3,7 +3,7 @@ title: "SEO Guidelines for Explicit Content"
 source: https://developers.google.com/search/docs/specialty/explicit/guidelines
 section: Ecommerce, international and explicit content
 google_last_updated: 2026-12-09
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Guidelines for sites with explicit content

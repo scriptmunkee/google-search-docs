@@ -3,7 +3,7 @@ title: "What Is a Sitemap"
 source: https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview
 section: Crawling and indexing
 google_last_updated: 2026-11-27
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # What Is a Sitemap | Google Search Central

@@ -3,7 +3,7 @@ title: "Education Q&A Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/education-qa
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Education Q&amp;A Structured Data | Google Search Central

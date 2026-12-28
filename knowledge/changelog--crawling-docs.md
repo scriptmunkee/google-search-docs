@@ -3,7 +3,7 @@ title: "Google's Crawling Documentation Changelog"
 source: https://developers.google.com/crawling/docs/changelog
 section: Documentation changelog
 google_last_updated: 2026-12-04
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Changelog

@@ -3,7 +3,7 @@ title: "File Types Indexable by Google"
 source: https://developers.google.com/search/docs/crawling-indexing/indexable-file-types
 section: Crawling and indexing
 google_last_updated: 2026-02-03
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # File Types Indexable by Google | Google Search Central

@@ -3,7 +3,7 @@ title: "Managing Multi-Regional and Multilingual Sites"
 source: https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites
 section: Ecommerce, international and explicit content
 google_last_updated: 2026-12-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Managing multi-regional and multilingual sites

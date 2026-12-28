@@ -3,7 +3,7 @@ title: "How the Google-Extended Product Token Works"
 source: https://developers.google.com/crawling/docs/google-extended
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-11-24
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How the Google-Extended Product Token Works | Google Crawling Infrastructure

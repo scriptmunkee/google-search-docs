@@ -3,7 +3,7 @@ title: "Book Schema for Google Search"
 source: https://developers.google.com/search/docs/appearance/structured-data/book
 section: Structured data
 google_last_updated: 2026-11-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Book Schema for Google Search | Google Search Central

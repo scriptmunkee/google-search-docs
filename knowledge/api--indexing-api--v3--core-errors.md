@@ -3,7 +3,7 @@ title: "List of Indexing API Errors"
 source: https://developers.google.com/search/apis/indexing-api/v3/core-errors
 section: Indexing API and Trends API
 google_last_updated: 2026-11-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # List of Indexing API Errors | Google Search Central

@@ -3,7 +3,7 @@ title: "Fix Lazy-Loaded Website Content"
 source: https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading
 section: Crawling and indexing
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Fix Lazy-Loaded Website Content | Google Search Central

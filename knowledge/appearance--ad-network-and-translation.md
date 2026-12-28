@@ -3,7 +3,7 @@ title: "Ad Networks & Translation Search Features"
 source: https://developers.google.com/search/docs/appearance/ad-network-and-translation
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Ad Networks &amp; Translation Search Features | Google Search Central

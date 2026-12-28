@@ -3,7 +3,7 @@ title: "How to Use the Indexing API"
 source: https://developers.google.com/search/apis/indexing-api/v3/using-api
 section: Indexing API and Trends API
 google_last_updated: 2026-11-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # How to Use the Indexing API | Google Search Central

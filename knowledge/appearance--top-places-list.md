@@ -3,7 +3,7 @@ title: "Top Places List Optimization"
 source: https://developers.google.com/search/docs/appearance/top-places-list
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Top Places List Optimization | Google Search Central

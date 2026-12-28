@@ -3,7 +3,7 @@ title: "Image SEO Best Practices"
 source: https://developers.google.com/search/docs/appearance/google-images
 section: Search appearance
 google_last_updated: 2026-03-02
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Image SEO Best Practices | Google Search Central

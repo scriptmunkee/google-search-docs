@@ -3,7 +3,7 @@ title: "Updating Your Robots.txt File"
 source: https://developers.google.com/crawling/docs/robots-txt/submit-updated-robots-txt
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2025-11-21
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Updating Your Robots.txt File | Google Crawling Infrastructure

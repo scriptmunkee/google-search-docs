@@ -3,7 +3,7 @@ title: "In-Depth Guide to How Google Search Works"
 source: https://developers.google.com/search/docs/fundamentals/how-search-works
 section: Fundamentals and AI guidance
 google_last_updated: 2025-12-18
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # In-Depth Guide to How Google Search Works | Google Search Central

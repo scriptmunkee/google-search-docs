@@ -3,7 +3,7 @@ title: "APIs-Google User Agent"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/apis-user-agent
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-11-23
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # APIs-Google User Agent | Google Crawling Infrastructure

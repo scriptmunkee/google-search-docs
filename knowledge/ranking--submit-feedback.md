@@ -3,7 +3,7 @@ title: "Submit Feedback About Ranking Changes in Google Search"
 source: https://developers.google.com/search/docs/ranking/submit-feedback
 section: Ranking and updates
 google_last_updated: 2026-12-03
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Submit feedback about ranking changes in Google Search

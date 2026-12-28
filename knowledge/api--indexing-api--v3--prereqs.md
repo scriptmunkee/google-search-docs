@@ -3,7 +3,7 @@ title: "Prerequisites for the Indexing API"
 source: https://developers.google.com/search/apis/indexing-api/v3/prereqs
 section: Indexing API and Trends API
 google_last_updated: 2026-11-07
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Prerequisites for the Indexing API | Google Search Central

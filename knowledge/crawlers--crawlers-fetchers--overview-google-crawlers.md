@@ -3,7 +3,7 @@ title: "Google Crawler (User Agent) Overview"
 source: https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers
 section: Google crawlers, robots.txt and crawl budget
 google_last_updated: 2026-06-12
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Google Crawler (User Agent) Overview | Google Crawling Infrastructure

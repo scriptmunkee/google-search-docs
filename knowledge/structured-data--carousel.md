@@ -3,7 +3,7 @@ title: "Carousel (ItemList) Structured Data"
 source: https://developers.google.com/search/docs/appearance/structured-data/carousel
 section: Structured data
 google_last_updated: 2026-09-08
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Carousel (ItemList) Structured Data | Google Search Central

@@ -3,7 +3,7 @@ title: "Understanding Core Web Vitals and Google search results"
 source: https://developers.google.com/search/docs/appearance/core-web-vitals
 section: Search appearance
 google_last_updated: 2025-12-10
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Understanding Core Web Vitals and Google search results | Google Search Central

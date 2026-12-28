@@ -3,7 +3,7 @@ title: "Identify Google Search Traffic in Analytics and Logs"
 source: https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic
 section: Monitoring and debugging
 google_last_updated: 2026-12-01
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # Identify Google Search Traffic in Analytics and Logs | Google Search Central

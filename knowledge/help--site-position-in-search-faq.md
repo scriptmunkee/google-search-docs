@@ -3,7 +3,7 @@ title: "FAQ: Site Position in Google Search"
 source: https://developers.google.com/search/help/site-position-in-search-faq
 section: Help and FAQs
 google_last_updated: 2026-05-06
-retrieved: 2026-12-23
+retrieved: 2026-12-28
 ---
 
 # FAQ: Site Position in Google Search | Google Search Central
